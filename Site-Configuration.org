@@ -1,0 +1,1 @@
+This document attempts to explain the config file, though comments are included for a quick reference.
