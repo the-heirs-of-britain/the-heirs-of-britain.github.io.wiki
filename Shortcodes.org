@@ -1,0 +1,20 @@
+This page serves to document the shortcodes available for use on the site. While there is only one on the site currently, if you add any later you can document them here. TLDR:
+#+begin_quote
+"A shortcode is a simple snippet inside a content file that Hugo will render using a predefined template."
+#+end_quote
+-- Hugo's own [[https://gohugo.io/content-management/shortcodes/][documentation]]
+
+* Infobox
+An infobox for any PCs, NPCs, locations, etc. Basically any side notes. Note that the header is required for your markdown for the table.
+
+*Usage*
+```markdown
+{{< infobox title="Infobox Title" image="https://images.unsplash.com/photo-1632951634308-d7889939c125" caption="some woods and a river.">}}
+| | |
+|--|--|
+| Item 1 | Item 2 |
+| Item 1a | Item 2a |
+{{< /infobox >}}
+
+```
+* TODO Gallery
